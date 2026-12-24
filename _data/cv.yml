@@ -5,7 +5,7 @@ cv:
   #location: ""
   #image: ""
   summary: Data Scientist and AI Researcher currently working on Explainable and Trustworthy AI. Over the last 6+ years, I have developed ML methods applied to problems spanning drug sensitivity analysis, tabular data modeling, and graph representation learning, translating research advances into reliable tools that support AI-assisted decision-making in scientific and real-world settings.
-      
+
   sections:
     Education:
       - institution: University of Bologna & ISI Foundation
@@ -17,7 +17,7 @@ cv:
         end_date: 2023
         highlights:
           - 'Thesis: "Learning Representations for Graph-Structured Socio-Technical Systems" (node embeddings, dynamic networks, link prediction).'
-          - 'Supervisors: Ciro Cattuto (ISI Foundation), André Panisson (ISI Foundation, CENTAI).'
+          - "Supervisors: Ciro Cattuto (ISI Foundation), André Panisson (ISI Foundation, CENTAI)."
 
       - institution: University of Turin
         location: Turin, IT
@@ -28,8 +28,8 @@ cv:
         end_date: 2017
         highlights:
           - 'Thesis: "Statistical Analysis and Modelling of Users Exploratory Behaviour in Vector Embedding Spaces" (word embeddings, large-scale text processing, user modeling).'
-          - 'Supervisors: Ciro Cattuto (ISI Foundation), André Panisson (ISI Foundation).'
-        
+          - "Supervisors: Ciro Cattuto (ISI Foundation), André Panisson (ISI Foundation)."
+
       - institution: University of Turin
         location: Turin, IT
         # url: ""
@@ -45,7 +45,7 @@ cv:
         position: Postdoctoral Researcher
         location: Pisa, IT
         start_date: 2023
-        # end_date: 
+        # end_date:
         summary: KDD Lab member. ERC Advanced Grant *XAI* project team (2023-2025). Co-writer of the ERC Proof-of-Concept *ILLUME-4-Science* and WP-leader (2025-2026).
         highlights:
           - Designed and implemented meta-encoding pipelines to produce local explanations without per-sample surrogate retraining, achieving orders-of-magnitude faster inference and supporting XAI-assisted scientific hypothesis formulation (e.g., discovery of gene-gene interactions driving cancer cell drug response from transcriptomics data)
@@ -56,10 +56,10 @@ cv:
         location: Turin, IT
         start_date: Oct 2022
         end_date: Feb 2023
-        summary: Visiting internship within the Responsible AI group led by Principal Researcher André Panisson. 
+        summary: Visiting internship within the Responsible AI group led by Principal Researcher André Panisson.
         highlights:
           - Built self-explainable graph neural networks that improve produce explainable graph features usable in downstream link prediction and node classification workflows.
-        
+
       - company: Delft University of Technology
         position: Research Intern
         location: Delft, NL
@@ -67,7 +67,7 @@ cv:
         summary: Visiting internship within the Web Information System group led by Associate Professor Avishek Anand, within the Software Technology department.
         highlights:
           - Implemented node retrofitting methods for post-processing graph embeddings and obtaining human-interpretable features.
-        
+
       - company: L3S Research Center
         position: Research Intern - SoBigData++ Transnational Access
         location: Hannover, DE
@@ -76,7 +76,7 @@ cv:
         summary: Visiting internship for the research track *Social Impact of AI and explainable ML*, in collaboration with Profs. Avishek Anand and Megha Khosla.
         highlights:
           - Designed feature-level explainability methods for opaque node embeddings, with benchmarking of existing embedding methods for graphs.
-        
+
       - company: ISI Foundation
         position: Doctoral Researcher
         location: Turin, IT
@@ -85,35 +85,35 @@ cv:
         summary: ""
         highlights:
           - Developed node embedding algorithms for dynamic graphs and hypergraphs, with applications in link prediction for social network analysis and epidemiological forecasting.
-          
+
       - company: ISI Foundation
-        position: Junior Researcher - Lagrange Applied Research Scholarship 
+        position: Junior Researcher - Lagrange Applied Research Scholarship
         location: Turin, IT
         start_date: 2017
         end_date: 2018
         summary: ""
         highlights:
           - Inferred human behavior from call detail records to characterize gender-based urban mobility; developed urban-level income predictors from satellite imagery and FB Ads attributes.
-        
+
     Honors and Awards:
       - title: Proof of Concept ILLUME-4-Science
         date: 2026
         awarder: European Research Council
         url:
         summary: Co-writer and WP-leader for an 18-month technology-transfer project translating XAI research prototypes into applied ML tools.
-        
+
       - title: SoBigData++ Transnational Access
         date: 2022
         awarder: SoBigData
         url:
         summary: Recipient of a two-month research scholarship in "Social Impact of AI and Explainable ML", providing access to big-data computing platforms and computational methods within European research infrastructures.
-        
+
       - title: Lagrange Applied Research Scholarship
         date: 2017
         awarder: Fondazione CRT / ISI Foundation
         url:
         summary: Recipient of a one-year research scholarship supporting projects in Data Science and Digital Epidemiology at the intersection of science, technology, and public health.
-    
+
     Selected Talks and Presentations:
       - bullet: >-
           **KDD 2026, Jeju Island.**
@@ -134,38 +134,37 @@ cv:
            
     Academic Service:
       - bullet: >-
-         **Co-organizer.** ILLUME-4-Science project kick-off event, Pisa, 2026.
+          **Co-organizer.** ILLUME-4-Science project kick-off event, Pisa, 2026.
       - bullet: >-
-         **Local organizer.** International Conference on Hybrid Human-Artificial Intelligence (HHAI), Pisa, 2025.
+          **Local organizer.** International Conference on Hybrid Human-Artificial Intelligence (HHAI), Pisa, 2025.
       - bullet: >-
-         **Co-organizer.** First XAI Hackathon, Pisa, 2024.
+          **Co-organizer.** First XAI Hackathon, Pisa, 2024.
       - bullet: >-
           **Program Committee Member.**
           AAAI 2027, Discovery Science 2026, ECML-PKDD 2026, XAI Conference 2026, Discovery Science 2026, XAI Conference 2025.
       - bullet: >-
           **Reviewer.** Conferences including KDD, AAAI and ECML-PKDD, and journals including Sci.Rep., Mach.Learn., DAMI, and ACM TKDD. 
-          
 
     Skills:
       - name: Programming & Machine Learning
         icon: fa-solid fa-code
         keywords: "Python, Pandas, PyTorch, PyTorch Geometric, LangChain, Scikit-Learn, SHAP, NetworkX, PySpark, Optuna, Gensim"
-        
+
     Certificates:
       - name: Building RAG Agents with LLMs
         date: 2024
         issuer: NVIDIA Deep Learning Institute
         #icon: fa-solid fa-location-dot
-        
+
       - name: Building Transformer-Based Natural Language Processing Applications
         date: 2023
         issuer: NVIDIA Deep Learning Institute
-        #icon: fa-solid fa-location-dot  
-        
+        #icon: fa-solid fa-location-dot
+
       - name: Fundamentals of Accelerated Computing with CUDA C/C++, Fundamentals of Accelerated Computing with CUDA Python, Accelerating CUDA C++ Applications with Multiple GPUs
         date: 2021
         issuer: NVIDIA Deep Learning Institute
-        #icon: fa-solid fa-location-dot     
+        #icon: fa-solid fa-location-dot
 
     Languages:
       - name: Italian
@@ -173,12 +172,6 @@ cv:
 
       - name: English
         summary: "Professional fluency"
-        
+
       - name: French
         summary: "Basic knowledge"
-
-    
-    
-    
-   
-        

@@ -6,4 +6,3 @@ nav: true
 ---
 
 {% include news.liquid %}
-

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 New paper accepted at **IEEE TKDE**: [*DINE: Dimensional Interpretability of Node Embeddings*](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10591463), with M. Khosla, A. Panisson, and A. Anand.
+🎉 New paper accepted at **IEEE TKDE**: [_DINE: Dimensional Interpretability of Node Embeddings_](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10591463), with M. Khosla, A. Panisson, and A. Anand.
