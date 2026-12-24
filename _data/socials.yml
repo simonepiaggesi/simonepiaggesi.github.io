@@ -3,8 +3,8 @@
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 
 #cv_pdf: # path to your CV PDF file
-email: simone.piaggesi@di.unipi.it # your email address
+email: simone.piaggesi@di.unipi.it 
 linkedin_username: simonepiaggesi
 github_username: simonepiaggesi
-scholar_userid: JDgHtZ8AAAAJ # your Google Scholar ID
-
+scholar_userid: JDgHtZ8AAAAJ 
+orcid_id: "0000-0001-9710-6255"

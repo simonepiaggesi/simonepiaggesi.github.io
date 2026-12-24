@@ -95,8 +95,6 @@ cv:
         highlights:
           - Inferred human behavior from call detail records to characterize gender-based urban mobility; developed urban-level income predictors from satellite imagery and FB Ads attributes.
         
-
-
     Honors and Awards:
       - title: Proof of Concept ILLUME-4-Science
         date: 2026
@@ -115,8 +113,39 @@ cv:
         awarder: Fondazione CRT / ISI Foundation
         url:
         summary: Recipient of a one-year research scholarship supporting projects in Data Science and Digital Epidemiology at the intersection of science, technology, and public health.
-        
-        
+    
+    Selected Talks and Presentations:
+      - bullet: >-
+          **KDD 2026, Jeju Island.**
+          Explainable AI for Cancer Drug Response Prediction:
+          Beyond Univariate Feature Attributions (poster).
+      - bullet: >-
+          **ICDM 2025, Washington DC.**
+          Post-hoc explainability for tabular data with interpretable meta-encoding (oral and poster).
+      - bullet: >-
+          **M2L Summer School 2025, Split.**
+          Post-hoc explainability for tabular data with interpretable meta-encoding (poster).
+      - bullet: >-
+          **Learning on Graphs Conference 2022, Online.**
+          Effective higher-order link prediction and reconstruction from simplicial complex embeddings (poster).
+      - bullet: >-
+          **Conference on Complex Systems 2022, Palma de Mallorca.**
+          Simplicial complex embeddings for higher-order link prediction and reconstruction (oral).
+           
+    Academic Service:
+      - bullet: >-
+         **Co-organizer.** ILLUME-4-Science project kick-off event, Pisa, 2026.
+      - bullet: >-
+         **Local organizer.** International Conference on Hybrid Human-Artificial Intelligence (HHAI), Pisa, 2025.
+      - bullet: >-
+         **Co-organizer.** First XAI Hackathon, Pisa, 2024.
+      - bullet: >-
+          **Program Committee Member.**
+          AAAI 2027, Discovery Science 2026, ECML-PKDD 2026, XAI Conference 2026, Discovery Science 2026, XAI Conference 2025.
+      - bullet: >-
+          **Reviewer.** Conferences including KDD, AAAI and ECML-PKDD, and journals including Sci.Rep., Mach.Learn., DAMI, and ACM TKDD. 
+          
+
     Skills:
       - name: Programming & Machine Learning
         icon: fa-solid fa-code
@@ -138,9 +167,6 @@ cv:
         issuer: NVIDIA Deep Learning Institute
         #icon: fa-solid fa-location-dot     
 
-      
-     
-  
     Languages:
       - name: Italian
         summary: "Native speaker"
@@ -152,3 +178,7 @@ cv:
         summary: "Basic knowledge"
 
     
+    
+    
+   
+        
