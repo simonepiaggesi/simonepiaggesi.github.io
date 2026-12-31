@@ -1,14 +1,44 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - simonepiaggesi
 
-repo_description_lines_max: 2
+# Sections appear in this order. Edit title to rename a section.
+sections:
+  - id: tabular
+    title: "Tabular data"
+#  - id: graph
+#    title: "Graphs"
 
+# name sets the GitHub link; display_name sets the title shown on the card.
+# Add your own description and conference. Leave conference blank to hide it.
+# Use >- for descriptions spanning multiple lines.
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - name: simonepiaggesi/hndt
+    section: tabular
+    display_name: "HNDT"
+    description: "Rule-based deep neural model for tabular data that generate input-conditioned neural trees to make predictions."
+    conference: "Preprint"
+  - name: simonepiaggesi/illume
+    section: tabular
+    display_name: "ILLUME"
+    description: "Black-box explanation model for tabular data that generate local interpretable surrogates from meta-encoder deep neural networks."
+    conference: "ICDM 2025"
+  - name: simonepiaggesi/illume-plus
+    section: tabular
+    display_name: "ILLUME+"
+    description: "Black-box explanation model for cancer drug response prediction from transcriptomics tabular data, based on low-rank layers."
+    conference: "KDD 2026 (AI4Sciences Track)"
+  - name: simonepiaggesi/cp-ils
+    section: tabular
+    display_name: "CP-ILS"
+    description: "Counterfactual search and prototype-based explanation model for tabular data."
+    conference: "IEEE Access"
+#  - name: simonepiaggesi/disene
+#    section: graph
+#    display_name: "DiSeNE"
+#    description: "Disentangled and self-explainable GNN model for node representation learning based."
+#    conference: "TMLR 2025"
+#  - name: simonepiaggesi/dine
+#    section: graph
+#    display_name: "DINE"
+#    description: "Sparse autoencoder method for dimensional interpretability of node embeddings."
+#    conference: "TKDE 2024"
